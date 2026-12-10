@@ -7,8 +7,8 @@ export async function onRequest(context) {
   const type = res.headers.get("content-type") || "";
   if (!guest || !type.includes("text/html")) return res;
 
-  const titleWithGuest = `Kính gửi ${guest} | Thiệp cưới Thùy Tiên & Thành Trung`;
-  const descWithGuest = `Kính gửi ${guest} đến dự buổi tiệc chung vui cùng Thùy Tiên & Thành Trung • 10:30 Chủ nhật, 10.01.2027 tại Tư gia (Vĩnh Long).`;
+  const titleWithGuest = `Kính gửi ${guest}`;
+  const descWithGuest = `Thiệp cưới Thùy Tiên & Thành Trung • 10.01.2027`;
 
   return new HTMLRewriter()
     .on("title", {
