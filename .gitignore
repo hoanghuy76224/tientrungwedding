@@ -1,0 +1,4 @@
+raw_photos/
+build.py
+__pycache__/
+*.pyc
