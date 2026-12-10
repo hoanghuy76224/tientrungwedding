@@ -45,28 +45,6 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 button:disabled{opacity:.45;cursor:default}
 [hidden]{display:none!important}
 
-/* Preview watermark banner (remove after payment) */
-.demo-banner{
-  position:fixed;
-  top:10px;
-  left:10px;
-  z-index:1000001;
-  background:rgba(76,6,9,.88);
-  color:#f9ece2;
-  border:1px solid rgba(236,222,202,.45);
-  backdrop-filter:blur(6px);
-  font-family:'Be Vietnam Pro',sans-serif;
-  font-size:10px;
-  font-weight:600;
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  padding:4px 11px;
-  border-radius:999px;
-  box-shadow:0 3px 12px rgba(0,0,0,.22);
-  pointer-events:none;
-  white-space:nowrap;
-}
-
 /* Split Envelope Opening */
 body.gate-closed{overflow:hidden}
 .split-envelope-opening{
@@ -472,8 +450,6 @@ td{white-space:pre-line;overflow-wrap:anywhere;max-width:260px}
 </style>
 </head>
 <body class="gate-closed">
-
-<div class="demo-banner" id="demo-banner">Bản xem thử</div>
 
 <!-- Opening Split Envelope -->
 <div aria-label="Mở thiệp cưới Thùy Tiên và Thành Trung" class="split-envelope-opening" id="opening-gate" role="button" tabindex="0">
