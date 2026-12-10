@@ -8,7 +8,7 @@ export async function onRequest(context) {
   if (!guest || !type.includes("text/html")) return res;
 
   const titleWithGuest = `Kính gửi ${guest}`;
-  const descWithGuest = `Thiệp cưới Thùy Tiên & Thành Trung • 10.01.2027`;
+  const descWithGuest = `Thùy Tiên & Thành Trung • 10.01.2027`;
 
   return new HTMLRewriter()
     .on("title", {
