@@ -1092,14 +1092,14 @@ window.WeddingDB = {
   let cachedRows = [];
   function checkAdminRoute() {
     const isAdmin = location.hash === "#admin" || params.get("admin") === "1";
-    document.body.classList.toggle("admin-mode", isAdmin);
-    adminEl.hidden = !isAdmin;
     if (isAdmin) {
       stopMusic();
-      document.body.classList.remove("gate-closed");
-    } else {
-      layout();
+      location.replace("/admin.html");
+      return;
     }
+    document.body.classList.remove("admin-mode");
+    adminEl.hidden = true;
+    layout();
   }
   window.addEventListener("hashchange", checkAdminRoute);
   checkAdminRoute();
